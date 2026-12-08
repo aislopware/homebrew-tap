@@ -15,24 +15,24 @@ class Farm < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/aislopware/devicefarm/releases/download/v0.2.1/farm-v0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "2971a78b755213b7ce911f780615f01aaae26fb1f8dea05648a2c697d3f700b0"
+      url "https://github.com/aislopware/devicefarm/releases/download/v0.3.0/farm-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "75a9431bed632c7ac2dcff71dc9838b989c4521c6470d97f3718289404825012"
     end
     on_intel do
-      url "https://github.com/aislopware/devicefarm/archive/refs/tags/v0.2.1.tar.gz"
-      sha256 "8ea1a913cb2d01aaa89a46f4e36915988e050a4ed3438cf271d3c5db4ae05517"
+      url "https://github.com/aislopware/devicefarm/archive/refs/tags/v0.3.0.tar.gz"
+      sha256 "70ea37afc15030763141f4430146000f76e474df348072b0e5bec8cd47e8ccfe"
       depends_on "rust" => :build
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aislopware/devicefarm/releases/download/v0.2.1/farm-v0.2.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c63e2b2fbd1ee3ca64cffa30a23c7c000b1ddd2e4b2f1969689026d2e379e0e2"
+      url "https://github.com/aislopware/devicefarm/releases/download/v0.3.0/farm-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "56559312be2e053d390391f2bfff1122d1a2aa36d759f2e71d3ee85b71bbee22"
     end
     on_intel do
-      url "https://github.com/aislopware/devicefarm/releases/download/v0.2.1/farm-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a79298878c180b4c249897bb960a4c8f52a1d463e0851d47417d95453e0e143b"
+      url "https://github.com/aislopware/devicefarm/releases/download/v0.3.0/farm-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6af1d717164fe5d8a8e40db22f2857685072110e94cec6d9c83b363a8f3f830a"
     end
   end
 
